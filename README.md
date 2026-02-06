@@ -1,0 +1,1 @@
+# Lautatto-auto-center
